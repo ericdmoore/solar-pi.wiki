@@ -18,7 +18,7 @@ Raspberry Pi:
 - [Configuration](./Configuration)
 - [Local-DB](./Local-DB)
 
-Cloud Parts:
+[Cloud Parts](./Cloud-Parts):
 - [Storage/Database](./Cloud-Database)
 - [API Flavors](./Data-Layer)
   - [Query](./Data-Query)
@@ -32,7 +32,7 @@ Cloud Parts:
     - [Websocket/JSONND](./Websocket-Streaming)
     - [MQTT](./MQTT-Streaming)
     - [ZMQ](./ZMQ-Streaming)
-- Notifications
+- [Notifications](./Notifications)
    - [Email](./Notifications-Email)
    - [Slack](./Notifications-Slack)
    - [SMS](./Notifications-SMS)
