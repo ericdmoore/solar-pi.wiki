@@ -32,3 +32,7 @@ Cloud Parts:
     - [Websocket/JSONND](./Websocket-Streaming)
     - [MQTT](./MQTT-Streaming)
     - [ZMQ](./ZMQ-Streaming)
+- Notifications
+   - [Email](./Notifications-Email)
+   - [Slack](./Notifications-Slack)
+   - [SMS](./Notifications-SMS)
