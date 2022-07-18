@@ -1,1 +1,1 @@
-Notifications
+Emailed Notifications
