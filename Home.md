@@ -1,5 +1,6 @@
 Welcome to the solar-pi wiki!
 
+Hardware:
 - [Panels](./Solar-Panels)
 - [MPPT](./MPPT)
 - [Batteries](./Batteries)
@@ -7,10 +8,27 @@ Welcome to the solar-pi wiki!
 - [Voltage Regulators](./Voltage-Regulators)
 - [FuseBox](./Fusebox)
 
-Others
+[Automation](./Automation)
 - [Temperature Control](./Temperature-Control)
-- [Automations](./Automations)
+  - [Thermal Relays](./Automation#Thermal-Relays)
+  - [Photocell Relays](./Automation#Photocell-Relays)
+  - [12v Timer Switch](./Automation#12v-Timer-Switch)
 
-- Raspberry Pi
+Raspberry Pi:
 - [Configuration](./Configuration)
 - [Local-DB](./Local-DB)
+
+Cloud Parts:
+- [Storage/Database](./Cloud-Database)
+- [API Flavors](./Data-Layer)
+  - [Query](./Data-Query)
+    - [GraphQL](./Data-GraphQL)
+    - [RESTful](./Data-RESTful)
+  - [Queried Stream](./Data-Queried-Stream)
+    - [Websocket/JSONND](#)
+    - [MQTT](#)
+    - [ZMQ](#)
+  - [Streaming](./Data-Streaming)
+    - [Websocket/JSONND](#)
+    - [MQTT](#)
+    - [ZMQ](#)
