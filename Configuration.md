@@ -1,0 +1,11 @@
+- Max Sample Rate (2Hz?)
+- DoB / Start of Time
+- Host Hame
+- Sensor List:
+  - HW Location 
+  - Protocol Strategy
+  - Display Name
+  - Down Sample Rate
+- Cloud Configuration
+  - user/secret
+  - Infra Locaitons
