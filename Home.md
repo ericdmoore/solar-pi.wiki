@@ -1,6 +1,6 @@
 Welcome to the solar-pi wiki!
 
-Hardware:
+[Hardware](./Hardware):
 - [Panels](./Solar-Panels)
 - [MPPT](./MPPT)
 - [Batteries](./Batteries)
