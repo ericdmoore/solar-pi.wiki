@@ -1,4 +1,4 @@
 Welcome to the solar-pi wiki!
 
-- [Panels](/Solar-Panels)
-- [Batteries](/Batteries)
+- [Panels](./Solar-Panels)
+- [Batteries](./Batteries)
