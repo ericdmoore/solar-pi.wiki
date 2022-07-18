@@ -1,1 +1,1 @@
-MPPT
+Presently EPEVER is supported via the `RJ45 port` - but Im sure other MPPT/Charge controllers use the MODBUS protocol - in which case they would also be suported.
